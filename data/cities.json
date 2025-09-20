@@ -1,0 +1,136 @@
+{
+  "cities": [
+    {
+      "id": "50a8",
+      "cityName": "Sinarcas",
+      "country": "Spain",
+      "date": "2025-06-14T13:28:41.569Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "39.73788295230842",
+        "lng": "-1.1652187018372784"
+      }
+    },
+    {
+      "id": "0e79",
+      "cityName": "San Clemente",
+      "country": "Spain",
+      "date": "2025-06-14T13:55:54.605Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "39.39070513135407",
+        "lng": "-2.3736956437424883"
+      }
+    },
+    {
+      "id": "2d9d",
+      "cityName": "Villarta de los Montes",
+      "country": "Spain",
+      "date": "2025-06-14T13:56:50.304Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "39.203525294396925",
+        "lng": "-4.735255848672174"
+      }
+    },
+    {
+      "id": "289f",
+      "cityName": "Albarracin",
+      "country": "Spain",
+      "date": "2025-06-14T14:00:21.805Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "40.27600741106967",
+        "lng": "-1.5495726075703156"
+      }
+    },
+    {
+      "id": "cbc5",
+      "cityName": "Rueda de Jalon",
+      "country": "Spain",
+      "date": "2025-06-14T16:44:57.050Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "41.73065487945903",
+        "lng": "-1.346645008356531"
+      }
+    },
+    {
+      "id": "f685",
+      "cityName": "Candin",
+      "country": "Spain",
+      "date": "2025-06-15T09:28:01.720Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "42.86791267727937",
+        "lng": "-6.85699132166133"
+      }
+    },
+    {
+      "id": "11af",
+      "cityName": "Vijayapura",
+      "country": "India",
+      "date": "2025-06-15T09:29:57.222Z",
+      "notes": "",
+      "emoji": "🇮🇳",
+      "position": {
+        "lat": "16.79402390222473",
+        "lng": "75.72650463590021"
+      }
+    },
+    {
+      "id": "ab54",
+      "cityName": "Oropesa",
+      "country": "Spain",
+      "date": "2025-06-15T09:31:25.923Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "39.88065365837637",
+        "lng": "-5.142599852410018"
+      }
+    },
+    {
+      "id": "ecd6",
+      "cityName": "Channagiri",
+      "country": "India",
+      "date": "2025-06-18T13:51:49.943Z",
+      "notes": "",
+      "emoji": "🇮🇳",
+      "position": {
+        "lat": "13.978413020292683",
+        "lng": "75.99035845342577"
+      }
+    },
+    {
+      "id": "15e2",
+      "cityName": "Jamkhandi",
+      "country": "India",
+      "date": "2025-06-20T11:23:49.258Z",
+      "notes": "",
+      "emoji": "🇮🇳",
+      "position": {
+        "lat": "16.48651522235735",
+        "lng": "75.2419492194871"
+      }
+    },
+    {
+      "id": "c010",
+      "cityName": "Alfoz de Bricia",
+      "country": "Spain",
+      "date": "2025-06-20T11:25:13.825Z",
+      "notes": "",
+      "emoji": "🇪🇸",
+      "position": {
+        "lat": "42.902365296719154",
+        "lng": "-3.837492197465762"
+      }
+    }
+  ]
+}
